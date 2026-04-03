@@ -1,0 +1,10 @@
+gradio
+pillow
+inference-sdk
+fastapi
+uvicorn
+streamlit
+ultralytics
+numpy
+pandas
+opencv-python-headless
